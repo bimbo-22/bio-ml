@@ -1,0 +1,26 @@
+artifact_path: /Users/abimbola/Documents/UniVie/semester_3/bio-ml/mlruns/3/models/m-7addf4e512fd449d935292d18f09a654/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+    - sklearn.neighbors._ball_tree.BallTree
+    - sklearn.metrics._dist_metrics.JaccardDistance64
+mlflow_version: 3.18.0
+model_id: m-7addf4e512fd449d935292d18f09a654
+model_size_bytes: 112014
+model_uuid: m-7addf4e512fd449d935292d18f09a654
+prompts: null
+run_id: e1495a62b8e34b91b322db54d378bf6e
+utc_time_created: '2026-12-02 10:39:48.993185'

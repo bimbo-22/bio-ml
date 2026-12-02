@@ -1,0 +1,22 @@
+artifact_path: /Users/abimbola/Documents/UniVie/semester_3/bio-ml/mlruns/3/models/m-ab2bea0830dd45a38d4dda31e5c8a3bd/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.5
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.4.1
+mlflow_version: 3.18.0
+model_id: m-ab2bea0830dd45a38d4dda31e5c8a3bd
+model_size_bytes: 280970
+model_uuid: m-ab2bea0830dd45a38d4dda31e5c8a3bd
+prompts: null
+run_id: 8aa6afc5a33a40fb93ba3f041612177b
+utc_time_created: '2026-12-02 11:09:57.991404'
