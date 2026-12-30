@@ -1,0 +1,201 @@
+accession,organism,taxid,status,genus,taxonomy_status
+GCA_000010565.1,Pelotomaculum thermopropionicum SI (firmicutes),370438,ok,Pelotomaculum,ok
+GCA_000016165.1,Desulforamulus reducens MI-1 (firmicutes),349161,ok,Desulforamulus,ok
+GCA_000156055.1,Peptacetobacter hiranonis DSM 13275 (firmicutes),500633,ok,Peptacetobacter,ok
+GCA_000189775.3,Thermoanaerobacterium xylanolyticum LX-11 (firmicutes),858215,ok,Thermoanaerobacterium,ok
+GCA_000231035.3,Saccharomonospora iraqiensis subsp. paurometabolica YIM 90007 (high G+C Gram-positive bacteria),882084,ok,Saccharomonospora,ok
+GCA_000243395.3,Saccharomonospora glauca K62 (high G+C Gram-positive bacteria),928724,ok,Saccharomonospora,ok
+GCA_000258175.1,Saccharomonospora xinjiangensis XJ-54 (high G+C Gram-positive bacteria),882086,ok,Saccharomonospora,ok
+GCA_000259615.1,Salinispora arenicola ATCC BAA-917 (high G+C Gram-positive bacteria),391967,ok,Salinispora,ok
+GCA_000308695.1,Nocardia takedensis NBRC 100417 (high G+C Gram-positive bacteria),1206735,ok,Nocardia,ok
+GCA_000334155.1,Halalkalibacterium ligniniphilum (firmicutes),1134413,ok,Halalkalibacterium (ex Joshi et al. 2022),ok
+GCA_000341145.1,Nocardiopsis xinjiangensis YIM 90004 (high G+C Gram-positive bacteria),1246474,ok,Nocardiopsis,ok
+GCA_000383915.1,Amycolatopsis benzoatilytica AK 16/65 (high G+C Gram-positive bacteria),1089544,ok,Amycolatopsis,ok
+GCA_000428065.1,Shimazuella kribbensis DSM 45090 (firmicutes),1123252,ok,Shimazuella,ok
+GCA_000430685.1,Tuberibacillus calidus DSM 17572 (firmicutes),1123405,ok,Tuberibacillus,ok
+GCA_000520655.1,Paenibacillus graminis RSA19 (firmicutes),1333858,ok,Paenibacillus,ok
+GCA_000564855.1,Actinokineospora spheciospongiae (high G+C Gram-positive bacteria),909613,ok,Actinokineospora,ok
+GCA_000585375.1,Cryptosporangium arvum DSM 44712 (high G+C Gram-positive bacteria),927661,ok,Cryptosporangium,ok
+GCA_000598065.1,Paenibacillus darwinianus (firmicutes),1380763,ok,Paenibacillus,ok
+GCA_000686725.1,Clostridium akagii DSM 12554 (firmicutes),1121293,ok,Clostridium,ok
+GCA_000696185.1,Kitasatospora cheerisanensis KCTC 2395 (high G+C Gram-positive bacteria),1348663,ok,Kitasatospora,ok
+GCA_000709085.1,Virgibacillus alimentarius (firmicutes),698769,ok,Virgibacillus,ok
+GCA_000711975.1,Desulfofalx alkaliphila DSM 12257 (firmicutes),1121423,ok,Desulfofalx,ok
+GCA_000715605.1,Streptomyces speibonae (high G+C Gram-positive bacteria),195801,ok,Streptomyces,ok
+GCA_000715855.1,Actinoplanes liguriensis (high G+C Gram-positive bacteria),69484,ok,Actinoplanes,ok
+GCA_000716095.1,Actinoalloteichus caeruleus (high G+C Gram-positive bacteria),2893586,ok,Actinoalloteichus,ok
+GCA_000718095.1,Streptomyces scopuliridis RB72 (high G+C Gram-positive bacteria),1440053,ok,Streptomyces,ok
+GCA_000739045.1,Streptomyces mutabilis (high G+C Gram-positive bacteria),67332,ok,Streptomyces,ok
+GCA_000750005.1,Geobacillus icigianus (firmicutes),1430331,ok,Geobacillus,ok
+GCA_000763315.1,Thermoactinomyces daqus (firmicutes),1329516,ok,Thermoactinomyces,ok
+GCA_000768265.1,Neobacillus niacini (firmicutes),86668,ok,Neobacillus,ok
+GCA_000770675.1,Pontibacillus chungwhensis BH030062 (firmicutes),1385513,ok,Pontibacillus,ok
+GCA_000802245.2,Streptomyces pluripotens (high G+C Gram-positive bacteria),1355015,ok,Streptomyces,ok
+GCA_000826685.1,Streptomonospora alba (high G+C Gram-positive bacteria),183763,ok,Streptomonospora,ok
+GCA_000829445.1,Jeotgalibacillus alimentarius (firmicutes),135826,ok,Jeotgalibacillus,ok
+GCA_000981225.1,Allosalinactinospora lopnorensis (high G+C Gram-positive bacteria),1352348,ok,Allosalinactinospora,ok
+GCA_001012825.2,Paenibacillus etheri (firmicutes),1306852,ok,Paenibacillus,ok
+GCA_001187725.1,Brevibacillus reuszeri (firmicutes),54915,ok,Brevibacillus,ok
+GCA_001274775.1,Rossellomorea marisflavi (firmicutes),189381,ok,Rossellomorea,ok
+GCA_001274915.1,Halalkalibacterium halodurans (firmicutes),86665,ok,Halalkalibacterium (ex Joshi et al. 2022),ok
+GCA_001277345.1,Paenibacillus solani (firmicutes),1705565,ok,Paenibacillus,ok
+GCA_001278705.1,Bacillus gobiensis (firmicutes),1441095,ok,Bacillus,ok
+GCA_001315685.1,Kineosporia succinea JCM 9957 (high G+C Gram-positive bacteria),1307455,ok,Kineosporia,ok
+GCA_001418495.1,Streptomyces pathocidini (high G+C Gram-positive bacteria),1650571,ok,Streptomyces,ok
+GCA_001420595.1,Cytobacillus solani (firmicutes),1637975,ok,Cytobacillus,ok
+GCA_001439605.1,Cytobacillus praedii (firmicutes),1742358,ok,Cytobacillus,ok
+GCA_001514135.1,Streptomyces avermitilis (high G+C Gram-positive bacteria),33903,ok,Streptomyces,ok
+GCA_001514215.1,Streptomyces bungoensis (high G+C Gram-positive bacteria),285568,ok,Streptomyces,ok
+GCA_001567585.1,Micromonospora rosaria (high G+C Gram-positive bacteria),47874,ok,Micromonospora,ok
+GCA_001570525.1,Herbidospora sakaeratensis (high G+C Gram-positive bacteria),564415,ok,Herbidospora,ok
+GCA_001584325.1,Bacillus nakamurai (firmicutes),1793963,ok,Bacillus,ok
+GCA_001586195.1,Solibacillus silvestris (firmicutes),76853,ok,Solibacillus,ok
+GCA_001593985.1,Clostridium colicanis DSM 13634 (firmicutes),1121305,ok,Clostridium,ok
+GCA_001644195.2,Bacillus marinisedimentorum (firmicutes),1821260,ok,Bacillus,ok
+GCA_001660385.1,Thermobifida halotolerans (high G+C Gram-positive bacteria),483545,ok,Thermobifida,ok
+GCA_001675045.1,Paenibacillus oryzae (firmicutes),1844972,ok,Paenibacillus,ok
+GCA_001747425.1,Actinoalloteichus hymeniacidonis (high G+C Gram-positive bacteria),340345,ok,Actinoalloteichus,ok
+GCA_001921205.1,Actinophytocola xanthii (high G+C Gram-positive bacteria),1912961,ok,Actinophytocola,ok
+GCA_001969815.1,Bacillus swezeyi (firmicutes),1925020,ok,Bacillus,ok
+GCA_002003465.1,Caenibacillus caldisaponilyticus (firmicutes),1674942,ok,Caenibacillus,ok
+GCA_002019705.1,Shouchella patagoniensis (firmicutes),228576,ok,Shouchella,ok
+GCA_002021565.1,Paenibacillus selenitireducens (firmicutes),1324314,ok,Paenibacillus,ok
+GCA_002029255.1,Clostridium chromiireducens (firmicutes),225345,ok,Clostridium,ok
+GCA_002051585.1,Ruminiclostridium hungatei (firmicutes),48256,ok,Ruminiclostridium,ok
+GCA_002128405.1,Gottfriedia solisilvae (firmicutes),1516104,ok,Gottfriedia,ok
+GCA_002155975.1,Amycolatopsis kentuckyensis (high G+C Gram-positive bacteria),218823,ok,Amycolatopsis,ok
+GCA_002155995.1,Crossiella equi (high G+C Gram-positive bacteria),130796,ok,Crossiella,ok
+GCA_002234405.1,Amycolatopsis thailandensis (high G+C Gram-positive bacteria),589330,ok,Amycolatopsis,ok
+GCA_002234535.1,Actinoalloteichus hoggarensis (high G+C Gram-positive bacteria),1470176,ok,Actinoalloteichus,ok
+GCA_002237775.1,Domibacillus enclensis (firmicutes),1017273,ok,Domibacillus,ok
+GCA_002240225.1,Paenibacillus physcomitrellae (firmicutes),1619311,ok,Paenibacillus,ok
+GCA_002240415.1,Paenibacillus kribbensis (firmicutes),172713,ok,Paenibacillus,ok
+GCA_002352765.2,Alteribacter populi (firmicutes),2011011,ok,Alteribacter,ok
+GCA_002763455.1,Lentibacillus sediminis (firmicutes),1940529,ok,Lentibacillus,ok
+GCA_003001955.1,Prauserella shujinwangii (high G+C Gram-positive bacteria),1453103,ok,Prauserella,ok
+GCA_900096905.1,Pelagirhabdus alkalitolerans (firmicutes),1612202,ok,Pelagirhabdus,ok
+GCA_900099605.1,Alteribacillus persepolensis (firmicutes),568899,ok,Alteribacillus,ok
+GCA_900099895.1,Paenibacillus naphthalenovorans (firmicutes),162209,ok,Paenibacillus,ok
+GCA_900100275.1,Lentzea albidocapillata subsp. violacea (high G+C Gram-positive bacteria),128104,ok,Lentzea,ok
+GCA_900100315.1,Streptomyces indicus (high G+C Gram-positive bacteria),417292,ok,Streptomyces,ok
+GCA_900100395.1,Nonomuraea maritima (high G+C Gram-positive bacteria),683260,ok,Nonomuraea,ok
+GCA_900101585.1,Streptomyces prasinopilosus (high G+C Gram-positive bacteria),67344,ok,Streptomyces,ok
+GCA_900102965.1,Paenibacillus jilunlii (firmicutes),682956,ok,Paenibacillus,ok
+GCA_900108515.1,Halobacillus karajensis (firmicutes),195088,ok,Halobacillus,ok
+GCA_900110575.1,Amycolatopsis saalfeldensis (high G+C Gram-positive bacteria),394193,ok,Amycolatopsis,ok
+GCA_900110695.1,Virgibacillus subterraneus (firmicutes),621109,ok,Virgibacillus,ok
+GCA_900111295.1,Salipaludibacillus aurantiacus (firmicutes),1601833,ok,Salipaludibacillus,ok
+GCA_900111445.1,Oceanobacillus limi (firmicutes),930131,ok,Oceanobacillus,ok
+GCA_900111685.1,Nonomuraea wenchangensis (high G+C Gram-positive bacteria),568860,ok,Nonomuraea,ok
+GCA_900111795.1,Anoxybacillus pushchinoensis (firmicutes),150248,ok,Anoxybacillus,ok
+GCA_900112925.1,Paenibacillus algorifonticola (firmicutes),684063,ok,Paenibacillus,ok
+GCA_900114035.1,Amycolatopsis sacchari (high G+C Gram-positive bacteria),115433,ok,Amycolatopsis,ok
+GCA_900114215.1,Streptomyces mangrovi (high G+C Gram-positive bacteria),1206892,ok,Streptomyces,ok
+GCA_900115625.1,Salibacterium halotolerans (firmicutes),1884432,ok,Salibacterium,ok
+GCA_900115805.1,Psychrobacillus psychrotolerans (firmicutes),126156,ok,Psychrobacillus,ok
+GCA_900129895.1,Desulforamulus hydrothermalis Lam5 = DSM 18033 (firmicutes),1121428,ok,Desulforamulus,ok
+GCA_900142025.1,Desulfofundulus thermosubterraneus DSM 16057 (firmicutes),1121432,ok,Desulfofundulus,ok
+GCA_900188485.1,Asanoa hainanensis (high G+C Gram-positive bacteria),560556,ok,Asanoa,ok
+GCA_900207585.1,Bacillus oleivorans (firmicutes),1448271,ok,Bacillus,ok
+GCA_900215205.1,Paractinoplanes atraurantiacus (high G+C Gram-positive bacteria),1036182,ok,Paractinoplanes,ok
+GCA_900230195.1,Streptomyces zhaozhouensis (high G+C Gram-positive bacteria),1300267,ok,Streptomyces,ok
+GCA_000009365.1,Alcanivorax borkumensis SK2 (g-proteobacteria),393595,ok,Alcanivorax,ok
+GCA_000015245.1,Shewanella amazonensis SB2B (g-proteobacteria),326297,ok,Shewanella,ok
+GCA_000017245.1,Actinobacillus succinogenes 130Z (g-proteobacteria),339671,ok,Actinobacillus,ok
+GCA_000018605.1,Petrotoga mobilis SJ95 (bacteria),403833,ok,Petrotoga,ok
+GCA_000022325.1,Caldicellulosiruptor bescii DSM 6725 (firmicutes),521460,ok,Caldicellulosiruptor,ok
+GCA_000025265.1,Conexibacter woesei DSM 14684 (actinobacteria),469383,ok,Conexibacter,ok
+GCA_000026985.1,Erwinia pyrifoliae DSM 12163 (enterobacteria),644651,ok,Erwinia,ok
+GCA_000152825.2,Parvularcula bermudensis HTCC2503 (a-proteobacteria),314260,ok,Parvularcula,ok
+GCA_000166735.2,Leuconostoc inhae KCTC 3774 (firmicutes),927694,ok,Leuconostoc,ok
+GCA_000183405.1,Calditerrivibrio nitroreducens DSM 19672 (bacteria),768670,ok,Calditerrivibrio,ok
+GCA_000187585.1,Streptococcus peroris ATCC 700780 (firmicutes),888746,ok,Streptococcus,ok
+GCA_000191045.1,Desulfurobacterium thermolithotrophum DSM 11699 (bacteria),868864,ok,Desulfurobacterium,ok
+GCA_000210055.1,Gordonibacter pamelaeae 7-10-1-b (actinobacteria),657308,ok,Gordonibacter,ok
+GCA_000302595.1,Pedobacter arcticus A12 (CFB group bacteria),1206103,ok,Pedobacter,ok
+GCA_000314955.1,Paraglaciecola chathamensis S18K6 (g-proteobacteria),1127672,ok,Paraglaciecola,ok
+GCA_000315015.1,Paraglaciecola mesophila KMM 241 (g-proteobacteria),1128912,ok,Paraglaciecola,ok
+GCA_000364625.1,Pseudomonas thermotolerans DSM 14292 (g-proteobacteria),1123021,ok,Zestomonas,ok
+GCA_000367525.2,Phycicoccus elongatus Lp2 (high G+C Gram-positive bacteria),1193181,ok,Phycicoccus,ok
+GCA_000372885.1,Methyloversatilis thermotolerans (b-proteobacteria),1346290,ok,Methyloversatilis,ok
+GCA_000375445.1,Novosphingobium nitrogenifigens DSM 19370 (a-proteobacteria),983920,ok,Novosphingobium,ok
+GCA_000380485.1,Jongsikchunia kroppenstedtii DSM 45133 (high G+C Gram-positive bacteria),468556,ok,Jongsikchunia,ok
+GCA_000381125.1,Caldimonas manganoxidans ATCC BAA-369 (b-proteobacteria),1265502,ok,Caldimonas,ok
+GCA_000421825.1,Humibacter albus DSM 18994 (high G+C Gram-positive bacteria),1121952,ok,Humibacter,ok
+GCA_000423065.1,Christiangramia echinicola DSM 19838 (CFB group bacteria),1121931,ok,Christiangramia,ok
+GCA_000425725.1,Halomonas halocynthiae DSM 14573 (g-proteobacteria),1121940,ok,Halomonas,ok
+GCA_000427445.1,Methylocapsa acidiphila B2 (a-proteobacteria),395964,ok,Methylocapsa,ok
+GCA_000429065.1,Silanimonas lenta DSM 16282 (g-proteobacteria),1123253,ok,Silanimonas,ok
+GCA_000482725.1,Psychromonas arctica DSM 14288 (g-proteobacteria),1123036,ok,Psychromonas,ok
+GCA_000519125.1,Desulfocurvus vexinensis DSM 17965 (bacteria),1121406,ok,Desulfocurvus,ok
+GCA_000616025.1,Paraburkholderia kururiensis JCM 10599 = LMG 19447 (b-proteobacteria),1236956,ok,Paraburkholderia,ok
+GCA_000685015.1,Paraburkholderia bannensis NBRC 103871 (b-proteobacteria),1218075,ok,Paraburkholderia,ok
+GCA_000695255.1,Photobacterium galatheae (g-proteobacteria),1654360,ok,Photobacterium,ok
+GCA_000718085.1,Mycetocola saprophilus (high G+C Gram-positive bacteria),76636,ok,Mycetocola,ok
+GCA_000738775.1,Rhodococcus (subgen. Prescottella) defluvii (high G+C Gram-positive bacteria),1323361,ok,Rhodococcus,ok
+GCA_000786195.1,Kocuria rosea subsp. polaris (high G+C Gram-positive bacteria),136273,ok,Kocuria,ok
+GCA_000821185.1,Serratia symbiotica (enterobacteria),138074,ok,Serratia,ok
+GCA_000830155.1,Acinetobacter indicus CIP 110367 (g-proteobacteria),1341679,ok,Acinetobacter,ok
+GCA_000951135.1,Rouxiella chamberiensis (enterobacteria),1513468,ok,Rouxiella,ok
+GCA_001005315.1,Kordia jejudonensis (CFB group bacteria),1348245,ok,Kordia,ok
+GCA_001027865.1,Neisseria arctica (b-proteobacteria),1470200,ok,Neisseria,ok
+GCA_001046855.1,Nostocoides japonicum T1-X7 (high G+C Gram-positive bacteria),1194083,ok,Nostocoides,ok
+GCA_001238275.1,Bradyrhizobium viridifuturi (a-proteobacteria),1654716,ok,Bradyrhizobium,ok
+GCA_001293525.1,Pseudideonella sakaiensis (b-proteobacteria),1547922,ok,Pseudideonella,ok
+GCA_001293565.1,Ahrensia marina (a-proteobacteria),1514904,ok,Ahrensia,ok
+GCA_001311465.1,Holzapfeliella floricola DSM 23037 = JCM 16512 (firmicutes),1423744,ok,Holzapfeliella,ok
+GCA_001311485.1,Apilactobacillus ozensis DSM 23829 = JCM 17196 (firmicutes),1423781,ok,Apilactobacillus,ok
+GCA_001311765.1,Lactobacillus equicursoris DSM 19284 = JCM 14600 = CIP 110162 (firmicutes),1293597,ok,Lactobacillus,ok
+GCA_001434555.1,Amylolactobacillus amylotrophicus DSM 20534 (firmicutes),1423722,ok,Amylolactobacillus,ok
+GCA_001435065.1,Latilactobacillus fuchuensis DSM 14340 = JCM 11249 (firmicutes),1423747,ok,Latilactobacillus,ok
+GCA_001435395.1,Liquorilactobacillus vini DSM 20605 (firmicutes),1133569,ok,Liquorilactobacillus,ok
+GCA_001436505.1,Loigolactobacillus rennini DSM 20253 (firmicutes),1423796,ok,Loigolactobacillus,ok
+GCA_001437515.1,Levilactobacillus parabrevis (firmicutes),357278,ok,Levilactobacillus,ok
+GCA_001458395.1,Leisingera aquaemixtae (a-proteobacteria),1396826,ok,Leisingera,ok
+GCA_001494635.1,Tractidigestivibacter scatoligenes (actinobacteria),1299998,ok,Tractidigestivibacter,ok
+GCA_001517835.1,Caviibacter abscessus (fusobacteria),1766719,ok,Caviibacter,ok
+GCA_001571005.1,Herbiconiux solani NBRC 106740 (high G+C Gram-positive bacteria),1220584,ok,Herbiconiux,ok
+GCA_001613545.1,Terrimicrobium sacchariphilum (verrucomicrobia),690879,ok,Terrimicrobium,ok
+GCA_001632745.1,Aquimarina aggregata (CFB group bacteria),1642818,ok,Aquimarina,ok
+GCA_001642085.1,Streptococcus pantholopis (firmicutes),1811193,ok,Streptococcus,ok
+GCA_001647275.1,Rufibacter ruber (CFB group bacteria),1783499,ok,Rufibacter,ok
+GCA_001651865.1,Sinorhizobium glycinis (a-proteobacteria),1472378,ok,Sinorhizobium,ok
+GCA_001703635.1,Parahoeflea olei (a-proteobacteria),1480615,ok,Parahoeflea,ok
+GCA_001748245.1,Oligoflexus tunisiensis (bacteria),708132,ok,Oligoflexus,ok
+GCA_001816125.1,Hymenobacter coccineus (CFB group bacteria),1908235,ok,Hymenobacter,ok
+GCA_001881565.1,Eisenbergiella tayi (firmicutes),1432052,ok,Eisenbergiella,ok
+GCA_001885725.1,Enterococcus asini (firmicutes),57732,ok,Enterococcus,ok
+GCA_001921845.1,Streptococcus cuniculi (firmicutes),1432788,ok,Streptococcus,ok
+GCA_001936115.1,Boudabousia marimammalium (high G+C Gram-positive bacteria),156892,ok,Boudabousia,ok
+GCA_001956915.1,Intrasporangium flavum (high G+C Gram-positive bacteria),1428657,ok,Intrasporangium,ok
+GCA_002086635.1,Mycobacterium alsense (high G+C Gram-positive bacteria),324058,ok,Mycobacterium,ok
+GCA_002087235.1,Pseudomonas floridensis (g-proteobacteria),1958950,ok,Pseudomonas,ok
+GCA_002102215.1,Mycobacterium lacus (high G+C Gram-positive bacteria),169765,ok,Mycobacterium,ok
+GCA_002104535.1,Cognaticolwellia sediminilitoris (g-proteobacteria),1820336,ok,Cognaticolwellia,ok
+GCA_002204185.1,Rhizobium esperanzae (a-proteobacteria),1967781,ok,Rhizobium,ok
+GCA_002310855.1,Pseudoalteromonas agarivorans DSM 14585 (g-proteobacteria),1312369,ok,Pseudoalteromonas,ok
+GCA_002369955.1,Ichthyobacterium seriolicida (CFB group bacteria),242600,ok,Ichthyobacterium,ok
+GCA_002441655.1,Lactococcus fujiensis JCM 16395 (firmicutes),1291764,ok,Lactococcus,ok
+GCA_002563955.1,Paramicrobacterium agarici (high G+C Gram-positive bacteria),630514,ok,Paramicrobacterium,ok
+GCA_002583405.1,Secundilactobacillus silagincola (firmicutes),1714681,ok,Secundilactobacillus,ok
+GCA_002795865.1,Qipengyuania seohaensis (a-proteobacteria),266951,ok,Qipengyuania,ok
+GCA_002934605.1,Neolewinella xylanilytica (CFB group bacteria),1514080,ok,Neolewinella,ok
+GCA_002980575.1,Sphingobacterium gobiense (CFB group bacteria),1382456,ok,Sphingobacterium,ok
+GCA_900096585.1,Sanguibacter gelidistatuariae (high G+C Gram-positive bacteria),1814289,ok,Sanguibacter,ok
+GCA_900099995.1,Winogradskyella thalassocola (CFB group bacteria),262004,ok,Winogradskyella,ok
+GCA_900101615.1,Belnapia rosea (a-proteobacteria),938405,ok,Belnapia,ok
+GCA_900104045.1,Desulfonauticus submarinus (bacteria),206665,ok,Desulfonauticus,ok
+GCA_900105385.1,Microlunatus soli (high G+C Gram-positive bacteria),630515,ok,Microlunatus,ok
+GCA_900105535.1,Pseudarthrobacter equi (high G+C Gram-positive bacteria),728066,ok,Pseudarthrobacter,ok
+GCA_900105555.1,Pseudomonas coleopterorum (g-proteobacteria),1605838,ok,Pseudomonas,ok
+GCA_900105995.1,Pseudomonas pohangensis (g-proteobacteria),364197,ok,Pseudomonas,ok
+GCA_900107245.1,Lachnobacterium bovis DSM 14045 (firmicutes),1122142,ok,Lachnobacterium,ok
+GCA_900109285.1,Jannaschia helgolandensis (a-proteobacteria),188906,ok,Jannaschia,ok
+GCA_900109375.1,Aquimarina amphilecti (CFB group bacteria),1038014,ok,Aquimarina,ok
+GCA_900109855.1,Roseovarius tolerans (a-proteobacteria),74031,ok,Roseovarius,ok
+GCA_900114535.1,Methylobacterium pseudosasicola (a-proteobacteria),582667,ok,Methylobacterium,ok
+GCA_900129015.1,Cnuella takakiae (CFB group bacteria),1302690,ok,Cnuella,ok
+GCA_900129475.1,Tenacibaculum mesophilum (CFB group bacteria),104268,ok,Tenacibaculum,ok
+GCA_900155935.1,Solilutibacter tolerans (g-proteobacteria),1604334,ok,Solilutibacter,ok
+GCA_900188425.1,Antarctobacter heliothermus (a-proteobacteria),74033,ok,Antarctobacter,ok
+GCA_900199375.1,Gordonibacter urolithinfaciens (actinobacteria),1335613,ok,Gordonibacter,ok
